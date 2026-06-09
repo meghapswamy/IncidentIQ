@@ -1,0 +1,32 @@
+# LLM orchestration
+langgraph
+langchain
+langchain-groq
+langchain-community
+langchain-core
+
+# Vector store + embeddings
+chromadb
+sentence-transformers
+
+# Web search
+tavily-python
+
+# Observability
+langfuse
+
+# Telegram notifications
+python-telegram-bot
+
+# API + UI
+fastapi
+uvicorn
+streamlit
+pandas
+
+# Utilities
+python-dotenv
+pydantic
+httpx
+streamlit
+torchvision
